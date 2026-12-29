@@ -1,0 +1,17 @@
+{
+ "name": "uab_dance",
+ "group": "B11",
+ "stage": "S-train",
+ "verdict": "pass",
+ "reason": "converged, above the reference",
+ "metric": "target test accuracy (Crop36-C)",
+ "value": 0.0809,
+ "chance": 0.0411,
+ "first10_loss": 1.35434,
+ "last10_loss": 0.20602,
+ "gpu_h": 0.007,
+ "gpu": "0",
+ "seed": 777,
+ "date": "2026-12-30 07:32",
+ "notes": "DANCE (Saito et al. 2020): normalised features, cosine classifier (T 0.05), memory bank of target features, neighbourhood clustering (entropy of the similarity distribution to prototypes and memory, weight 0.05) + entropy separation (|H - log(K)/2| pushed away beyond margin 0.5, weight 0.5); source 26716 / target 26716 crops; reference = source-only; 3000 steps; logged loss = classification loss; seed 777"
+}
